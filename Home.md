@@ -1,18 +1,22 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-> Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
-> 
-
-# Programsko inženjerstvo ak.god 2024./2025
+# Programsko inženjerstvo ak. god. 2024./2025.
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# ReStore-Films
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Grupa: <TG08.1>
+##### Tim:
+> *Voditelj tima*:
+>>- Petar Majić (petar.majic@fer.unizg.hr) - Full-stack programer, dokumentacija
+> 
+>*Backend programeri*:
+>>- Lucija Kukavica (lucija.kukavica@fer.unizg.hr)
+>>- Anastazija Čelar (anastazija.celar@fer.unizg.hr)
+>>- Matej Šimek (matej.simek@fer.unizg.hr)
+> 
+>*Frontend programeri*:
+>>- Zvonimir Kilić (zvonimir.kilic@fer.unizg.hr)
+>>- Amalija Mustapić (amalija.mustapic@fer.unizg.hr)
+>>- Leon Vuk (leon.vuk@fer.unizg.hr)
 
 ##### Nastavnik: Vlado Sruk
 
