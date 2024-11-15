@@ -12,7 +12,7 @@
 | 6aad373   | Dodani dijagrami arhivske i radne baze podataka                  | Lucija Kukavica     | 6. studenoga 2024.            |
 | f186cef   | Ažurirani opisi obrazaca uporabe te dodani opisi sekvencijskih dijagrama | Lucija Kukavica     | 6. studenoga 2024.            |
 | 6d9f8cb   | Ažurirani sekvencijski dijagrami te odgovarajući opisi          | Zvonimir Kilić      | 6. studenoga 2024.            |
-| 6705dff   | Updated 2. Analiza zahtjeva (markdown)                           | Amalija Mustapic   | 6. studenoga 2024.            |
+| 6705dff   | Updated 2. Analiza zahtjeva                            | Amalija Mustapic   | 6. studenoga 2024.            |
 | 14fecfe   | Ažurirani nefunkcionalni zahtjevi                                | Amalija Mustapic   | 6. studenoga 2024.            |
 | d9b5fdd   | Dodani funkcionalni zahtjevi za svakog dionika                   | Amalija Mustapic   | 6. studenoga 2024.            |
 | 0eb1225   | Ažuriran naziv tima                                              | Petar Majić        | 6. studenoga 2024.            |
@@ -34,6 +34,6 @@
 | c7828b7   | Izbrisani komentari preuzeti iz predloška                        | Lucija Kukavica     | 13. studenoga 2024.           |
 | a8747d9   | Za obrasce uporabe navedeno koje funkcionalne zahtjeve obuhvaćaju | Amalija Mustapic   | 13. studenoga 2024.           |
 | bc0e045   | Dodan opis arhitekture sustava                                   | Amalija Mustapic   | 13. studenoga 2024.           |
-| 156fe3e   | Ažurirana 9. tocka po predlošku                                  | Petar Majić        | 15. studenoga 2024.           |
+| 156fe3e   | Ažurirana 9. stavka po predlošku                                  | Petar Majić        | 15. studenoga 2024.           |
 | 60aedb2   | Popunjene točke prikaza aktivnosti grupe                        | Petar Majić        | 15. studenoga 2024.           |
 | e323fa8   | Dodani linkovi za issue                                          | Petar Majić        | 15. studenoga 2024.           |
