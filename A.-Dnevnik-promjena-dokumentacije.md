@@ -26,9 +26,9 @@
 | b99e67b   | Dodan sekvencijski dijagram za voditelja te pripadajući opis     | Lucija Kukavica     | 12. studenoga 2024           |
 | 4abf0d5   | Update: uređeno po novom predlošku                               | Petar Majić        | 12. studenoga 2024           |
 | 252e868   | Update: uređeno po novom predlošku, preraspodjela zahtjeva      | Petar Majić        | 12. studenoga 2024           |
-| f8bf515   | Updated 5. Arhitektura i dizajn sustava (markdown)               | Celara Nastažija   | 12. studenoga 2024           |
-| 35d6b44   | Dodan dijagram razreda radne baze podataka                       | Celara Nastažija   | 12. studenoga 2024           |
-| bda9562   | Updated 5. Arhitektura i dizajn sustava (markdown)               | Celara Nastažija   | 12. studenoga 2024           |
+| f8bf515   | Updated 5. Arhitektura i dizajn sustava (markdown)               | Čelar Anastazija   | 12. studenoga 2024           |
+| 35d6b44   | Dodan dijagram razreda radne baze podataka                       | Čelar Anastazija   | 12. studenoga 2024           |
+| bda9562   | Updated 5. Arhitektura i dizajn sustava (markdown)               | Čelar Anastazija   | 12. studenoga 2024           |
 | 40e1785   | Azurirani dijagrami baze podataka, opisi tablica te dodan uvodni dio | Lucija Kukavica     | 13. studenoga 2024           |
 | 92d6827   | Ažurirani dijagrami obrazaca uporabe                             | Lucija Kukavica     | 13. studenoga 2024           |
 | c7828b7   | Izbrisani komentari preuzeti iz predloška                        | Lucija Kukavica     | 13. studenoga 2024           |
