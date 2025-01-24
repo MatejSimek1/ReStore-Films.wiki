@@ -28,7 +28,7 @@
 | 12. studenoga 2024.           | Dodan sekvencijski dijagram za voditelja te pripadajući opis           | Lucija Kukavica     |
 | 12. studenoga 2024.           | Uređeno prema novom predlošku                                          | Petar Majić         |
 | 12. studenoga 2024.           | Preraspodjela zahtjeva prema novom predlošku                           | Petar Majić         |
-| 12. studenoga 2024.           | Ažurirana 5. Arhitektura i dizajn sustava (markdown)                   | Anastazija Čelar    |
+| 12. studenoga 2024.           | Ažurirana 5. Arhitektura i dizajn sustava                  | Anastazija Čelar    |
 | 12. studenoga 2024.           | Dodan dijagram razreda radne baze podataka                              | Anastazija Čelar    |
 | 13. studenoga 2024.           | Ažurirani dijagrami baze podataka, opisi tablica te dodan uvodni dio  | Lucija Kukavica     |
 | 13. studenoga 2024.           | Ažurirani dijagrami obrazaca uporabe                                   | Lucija Kukavica     |
@@ -62,9 +62,8 @@
 | 24. siječnja 2025.           | Promijenjeni opisi tablica baze podataka                                | Anastazija Čelar    |
 | 24. siječnja 2025.           | Dokumentirani testovi u Seleniumu                                             | Petar Majić         |
 | 24. siječnja 2025.           | Dokumentirani testovi u JUnit-u                                            | Amalija Mustapić    |
-| 24. siječnja 2025.           | Dookumentirane popis tehnologija za implementaciju aplikacije          | Matej Šimek         |
+| 24. siječnja 2025.           | Dokumentirane popis tehnologija za implementaciju aplikacije          | Matej Šimek         |
 | 24. siječnja 2025.           | Dokumentiran zaključak i budući rad                                                | Petar Majić         |
 | 24. siječnja 2025.           | Dokumentirane upute za puštanje u pogon                         | Petar Majić         |
 | 24. siječnja 2025.           | Dokumentiran vodič za korištenje                                          | Petar Majić         |
 | 24. siječnja 2025.           | Ažuriran popis literature                                | Petar Majić         |
-
