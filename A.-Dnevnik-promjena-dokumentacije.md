@@ -67,3 +67,4 @@
 | 24. siječnja 2025.           | Dokumentirane upute za puštanje u pogon                         | Petar Majić         |
 | 24. siječnja 2025.           | Dokumentiran vodič za korištenje                                          | Petar Majić         |
 | 24. siječnja 2025.           | Ažuriran popis literature                                | Petar Majić         |
+| 24. siječnja 2025.           | Dokumentiran prikaz aktivnosti grupe                                | Petar Majić         |
