@@ -103,31 +103,31 @@
 
 | Aktivnost                                           | Petar Majić | Matej Šimek | Lucija Kukavica | Anastazija Čelar  | Zvonimir Kilić | Leon Vuk | Amalija Mustapić  |
 |-----------------------------------------------------|---------|---------|---------|---------|---------|---------|---------|
-| Upravljanje projektom                               |    10h  |    |         |         |         |         |         |
-| Opis projektnog zadatka                             |      |         |         |         |         |         |    3h     |
-| Funkcionalni zahtjevi                               |    2h     |   |     2h    |   2h      |         |         |   2h      |
-| Opis pojedinih obrazaca                             |    1h     |   |    1h     |   1h      |         |         |    2h     |
-| Dijagram obrazaca                                   |         |   |    3h     |    3h     |    3h     |     3h    |         |
-| Sekvencijski dijagrami                              |         |         | 3h  |         |   3h      |         |   3h      |
-| Opis ostalih zahtjeva                               |         |         |   |         |         |         |   2h      |
-| Arhitektura i dizajn sustava                        |   1h      |     3h    |    2h     |   |   2h      |   2h       |    2h     |
-| Baza podataka                                       |         |         |    4h     | 4h  |         |         |         |
-| Dijagram razreda                                    |         |         |         | 2h  |    2h     |         |         |
-| Dijagram stanja                                     |         |         |         |         |    |         |         |
-| Dijagram aktivnosti                                 |    1h     |         |         |         |   |         |         |
-| Dijagram komponenti                                 |    1h     |         |         |         |  |         |         |
-| Korištene tehnologije i alati                       |     2h    |    2h     |    2h     |   2h      |    2h     | 2h  |   2h      |
-| Ispitivanje programskog rješenja                    |     3h    |    3h     |    3h     |    3h     |    3h     |  3h  |    3h     |
-| Dijagram razmještaja                                |         |         |         |         |         |         |   |
-| Upute za puštanje u pogon                           |    4h     |         |         |         |         |         |   |
+| Upravljanje projektom                               |    15h  |    |         |         |         |         |         |
+| Opis projektnog zadatka                             |      |         |         |   1h      |    1h     |         |    5h     |
+| Funkcionalni zahtjevi                               |    2h     |   |     2h    |   2h      |   2h      |         |   6h      |
+| Opis pojedinih obrazaca                             |    2h     |   |    2h     |   2h      |         |         |    2h     |
+| Dijagram obrazaca                                   |         |   |    3h     |    3h     |    3h     |         |         |
+| Sekvencijski dijagrami                              |         |         | 3h  |    3h     |   3h      |         |   3h      |
+| Opis ostalih zahtjeva                               |         |         |   |         |         |         |   4h      |
+| Arhitektura i dizajn sustava                        |   1h      |     3h    |    10h     | 10h  |         |   2h       |    2h     |
+| Baza podataka                                       |         |         |    30h     | 30h  |         |         |         |
+| Dijagram razreda                                    |         |         |    5h     | 15h  |         |         |         |
+| Dijagram stanja                                     |         |         |     3h    |   3h      |    |         |         |
+| Dijagram aktivnosti                                 |         |         |     3h    |    3h     |   |         |         |
+| Dijagram komponenti                                 |    3h     |         |         |         |  |         |         |
+| Korištene tehnologije i alati                       |         |     2h    |         |        |         |   |         |
+| Ispitivanje programskog rješenja                    |     20h    |         |        |         |         |    |   30h      |
+| Dijagram razmještaja                                |    3h     |         |         |         |         |         |   |
+| Puštanje u pogon                           |    25h     |         |         |         |         |         |   |
 | Dnevnik sastajanja                                  |    1h     |         |         |         |         |         |  |
-| Zaključak i budući rad                              |         |         |         |         |         |         |   |
-| Popis literature                                    |         |         |         |         |         |         |  |
-| Izrada frontend dijela aplikacije u React okruženju    |         |   |         |         |   15h      |    15h     |         |
-| Izrada backend dijela aplikacije u SpringBoot okruženju| 1h  |    10h     |    10h     |    10h     |         |         |         |
-| Izrada baze podataka                                |         |         |  3h  |    3h     |         |         |         |
-| Spajanje s bazom podataka                           |    2h     |    2h     |         |   |         |         |         |
-| Izrada prezentacije                                 |    2h     |         |         |         |   |         |         |
+| Zaključak i budući rad                              |     1h    |         |         |         |         |         |   |
+| Popis literature                                    |     1h    |         |         |         |         |         |  |
+| Izrada frontend dijela aplikacije u React okruženju    |         |   |         |         |   90      |    150     |         |
+| Izrada backend dijela aplikacije u SpringBoot okruženju| 15h  |    120h     |    40h     |    40h     |         |         |         |
+| Izrada baze podataka                                |         |         |  5h  |    5h     |         |         |         |
+| Spajanje s bazom podataka                           |    10h     |    2h     |         |   |         |         |         |
+| Izrada prezentacije                                 |    3h     |         |         |         |   |         |         |
 
 
 # Dijagram pregleda promjena 
